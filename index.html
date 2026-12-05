@@ -55,7 +55,8 @@ h2{font-size:clamp(30px,4vw,46px);margin:8px 0 12px;line-height:1.1;font-weight:
 .sec-head{display:flex;align-items:center;gap:28px}
 .sec-head img{width:170px;flex:none}
 .decks{background:var(--surface)}
-.deck{display:grid;grid-template-columns:1.4fr .6fr;gap:32px;align-items:start;margin-bottom:64px}
+.deck>*{min-width:0}
+.deck{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,.6fr);gap:32px;align-items:start;margin-bottom:64px}
 .deck:last-child{margin-bottom:0}
 .viewer{background:var(--navy);border-radius:var(--radius);padding:14px}
 .viewer .stage{position:relative}
