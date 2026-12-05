@@ -4,7 +4,7 @@ mimetypes.add_type("video/mp4",".mp4"); mimetypes.add_type("image/webp",".webp")
 mimetypes.add_type("application/vnd.openxmlformats-officedocument.presentationml.presentation",".pptx")
 class H(SimpleHTTPRequestHandler):
     def end_headers(self):
-        self.send_header("Accept-Ranges","bytes"); self.send_header("Cache-Control","public, max-age=300"); super().end_headers()
+        self.send_header("Accept-Ranges","bytes"); self.send_header("Cache-Control","no-cache" if self.path.split("?")[0].endswith(("/",".html")) else "public, max-age=300"); super().end_headers()
     def send_head(self):
         rng=self.headers.get("Range"); path=self.translate_path(self.path)
         if not rng or not os.path.isfile(path): return super().send_head()
