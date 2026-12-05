@@ -10,7 +10,7 @@ Website (once GitHub Pages is on): https://mkultra00.github.io/aftercare-showcas
 
 | Video | Length | File |
 |---|---|---|
-| Dramatic narrated overview (ElevenLabs "Brian", score and sound effects) | 2:50 | [Aftercare_Agent_Dramatic.mp4](assets/video/Aftercare_Agent_Dramatic.mp4) |
+| Dramatic narrated overview with a simulated call (ElevenLabs voices, score and sound effects) | 2:56 | [Aftercare_Agent_Dramatic.mp4](assets/video/Aftercare_Agent_Dramatic.mp4) |
 | User-journey tutorial: one synthetic patient (SIM-P6), call to export | 4:06 | [aftercare_user_journey_tutorial.mp4](assets/video/aftercare_user_journey_tutorial.mp4) |
 | Narrated dashboard demo (ElevenLabs "Sarah") | 1:19 | [dashboard_demo_narrated.mp4](assets/video/dashboard_demo_narrated.mp4) |
 | Dashboard demo, captions only | 0:48 | [dashboard_demo_silent.mp4](assets/video/dashboard_demo_silent.mp4) |
